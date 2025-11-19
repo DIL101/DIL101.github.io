@@ -1,0 +1,29 @@
+body {
+    font-family: "Comic Sans MS", sans-serif;
+    background-color: #d2dce4;
+    padding: 20px;
+}
+
+h1 {
+    color: #333;
+    font-size: 32px;
+}
+
+h2 {
+    color: #444;
+}
+
+p, li {
+    font-size: 18px;
+}
+
+img {
+    border: 2px solid #777;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+/* Blue text class for emphasis */
+.blue-text {
+    color: #1E90FF;
+}
